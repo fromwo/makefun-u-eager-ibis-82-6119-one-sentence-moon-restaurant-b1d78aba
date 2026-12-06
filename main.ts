@@ -5,7 +5,7 @@ import { join } from "node:path";
 // who has just finished eating there. Verdict up front, then the
 // one-sixth-gravity complaint that only a lunar dining room could cause.
 const ENTRY =
-  "Five stars for the food, one star because in one-sixth gravity my soup escaped the bowl, drifted across the dining room, and the waiter billed me for the extra oxygen I used chasing it.";
+  "Five stars for the food, one star because in one-sixth gravity my soup slipped its bowl, drifted across the dining room, and the waiter charged me for the oxygen I burned chasing it.";
 
 if (ENTRY.length < 1 || ENTRY.length > 240) {
   throw new Error(`entry must be 1-240 characters, got ${ENTRY.length}`);
